@@ -13,7 +13,6 @@ const AdminRegistrationsPage = lazy(() => import('./pages/admin/AdminRegistratio
 const AdminTeamDetailPage = lazy(() => import('./pages/admin/AdminTeamDetailPage'));
 const AdminPaymentsPage = lazy(() => import('./pages/admin/AdminPaymentsPage'));
 const AdminParticipantsPage = lazy(() => import('./pages/admin/AdminParticipantsPage'));
-const AdminReviewsPage = lazy(() => import('./pages/admin/AdminReviewsPage'));
 
 // Sleek lightweight loading fallback
 const PageLoader = () => (
@@ -45,7 +44,6 @@ function App() {
             <Route path="/admin/registrations/:id" element={<AdminTeamDetailPage />} />
             <Route path="/admin/payments" element={<AdminPaymentsPage />} />
             <Route path="/admin/participants" element={<AdminParticipantsPage />} />
-            <Route path="/admin/reviews" element={<AdminReviewsPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Suspense>
